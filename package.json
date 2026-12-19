@@ -1,6 +1,6 @@
 {
-  "name": "daytona",
-  "version": "1.0.0",
+  "name": "daytonajs",
+  "version": "2.0.1",
   "description": "",
   "main": "index.js",
   "directories": {
@@ -22,6 +22,8 @@
     "express-rate-limit": "^8.7.6",
     "express-session": "^1.19.0",
     "helmet": "^9.0.0",
+    "imapflow": "^2.15.0",
+    "mailparser": "^3.15.5",
     "mongoose": "^9.13.6"
   }
 }
