@@ -2,6 +2,8 @@
 
 "use strict";
 
-const { runApp } = require("./lib/app-web-run");
+require("./lib/config");
 
-module.exports = { runApp };
+const { runWebApp } = require("./lib/app-web-run");
+
+module.exports = { runWebApp };
